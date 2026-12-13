@@ -1,6 +1,7 @@
 Rodrigo Delaunay
 
-BSc Computer Engineering (ISCTE-IUL) · Project manager (PMP certified) with experience in EU-funded technology programmes
+MSc Naval Administration (Naval School) · BSc Computer Engineering (ISCTE-IUL) · 
+Project Manager (PMP certified) with experience in EU-funded technology programmes
 
 I manage the delivery and budget of EU co-financed technology and infrastructure programmes — Horizon 2020, Internal Security Fund, Recovery and Resilience Plan and I write code. I completed my Computer Engineering degree at ISCTE in June 2026, in evening classes alongside a full-time role as an officer in the Portuguese Navy.
 
